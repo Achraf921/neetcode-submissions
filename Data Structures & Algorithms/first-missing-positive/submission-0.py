@@ -1,0 +1,8 @@
+class Solution:
+    def firstMissingPositive(self, nums: List[int]) -> int:
+        # here 0 is not considered positive
+        setnum = set(nums)
+        for num in range(1,len(nums)+1):
+            if num not in setnum: return num
+        return len(nums)+1
+        
